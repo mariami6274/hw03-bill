@@ -1,4 +1,4 @@
-PS C:\Users\user\Desktop\10x\bill> node bill.js
+## node bill.js
 87
 21
 true
