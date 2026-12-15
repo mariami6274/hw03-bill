@@ -1,4 +1,5 @@
 ## node bill.js
+```
 87
 21
 true
@@ -10,3 +11,4 @@ leftover: 3
 can Pay: true
 need Help: false
 Correct Bill: true
+```
